@@ -1,13 +1,42 @@
-# Hey, I'm Abhishek Honnapure
+<h1 align="center">Hey 👋, I'm Abhishek Honnapure</h1>
+<h3 align="center">Full-Stack Software Engineer | Founder @ Aivorylabs</h3>
+<hr>
 
-### Full-Stack & AI Engineer | Founder @ Aivorylabs
+### 🧭 About Me
 
-I build and ship production AI systems and full-stack products — multi-agent LLM workflows, RAG pipelines with source-cited answers, and evaluation/verification layers that measure whether the output is actually right.
+- 🚀 Founder & Full Stack Engineer @ **[Aivorylabs](https://aivorylabs.in)**
+- 🧑‍💻 Currently building **Axora**, a unified platform for managing startups
+- 🧩 Previously an SDE-1 Intern @ **Udaanly**
+- 📬 Reach me at **abhihonnapure@gmail.com**
 
-- **Founder & Full Stack Engineer @ [Aivorylabs](https://aivorylabs.in)** — sole engineer for a software consultancy; I own client scoping, architecture, APIs and deployment end to end.
-- **Building [MedDocs AI](https://meddoc-ai-zeta.vercel.app)** — multi-agent classification, extraction and verification of healthcare documents (LangGraph, FastAPI, pgvector RAG). An independent verifier cross-checks every extraction against the source text; benchmarked on 24 documents / 127 ground-truth rows.
-- **Building [Axora](https://axora.aivorylabs.in)** — unified AI gateway routing across LLM providers with streaming, tool-calling passthrough and per-request usage/cost tracking.
-- **Previously SDE Intern @ Udaan.com** — microservices and real-time risk scoring (150+ requests/day, turnaround from 24 hours to under 3 minutes, 90% accuracy over 50+ cases); lending-app UI, onboarding and production iOS/Android testing.
-- **Stack:** Python, TypeScript, FastAPI, Node.js, React/Next.js, React Native, PostgreSQL, Redis, Kafka, Docker, AWS/Azure, LangGraph, RAG, LLM evals.
-- **Open to:** AI Engineer, Full-Stack and Forward Deployed Engineer roles at product startups — Bengaluru or remote, can join immediately.
-- Reach me: abhihonnapure@gmail.com · [LinkedIn](https://www.linkedin.com/in/abhishekhonnapure) · [honnapure.com](https://honnapure.com)
+<hr>
+
+### 💡 What I Do
+
+- ⚙️ MVP & Prototyping
+- ⚔️ Cross Platform Development
+- 🤖 AI & Automation
+- 🛠️ System Design
+- 👨‍💼 Technical Consulting
+
+<hr>
+
+### ⬇️ Connect with Me
+
+<p align="center">
+ <a href="https://www.linkedin.com/in/abhishek-honnapure-8aab7822a/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" /></a>
+ <a href="https://twitter.com/its_abhishek" target="_blank"><img src="https://img.shields.io/badge/Twitter-Follow-blue?style=for-the-badge&logo=twitter" /></a>
+ <a href="https://instagram.com/its_abhishek" target="_blank"><img src="https://img.shields.io/badge/Instagram-Follow-pink?style=for-the-badge&logo=instagram" /></a>
+</p>
+
+<hr>
+
+### 📊 GitHub Stats & Activity
+
+<a href="https://honnapure.com"><img src="https://github-readme-stats.vercel.app/api?username=its-abhishek&show_icons=true&theme=tokyonight" alt="Abhishek's GitHub stats" /></a>
+
+<hr>
+
+<div align="center">
+  ***** Show some ❤️ by starring some of my repositories! *****
+</div>
