@@ -6,7 +6,7 @@
 
 - 🚀 Founder & Full Stack Engineer @ **[Aivorylabs](https://aivorylabs.in)**
 - 🧑‍💻 Currently building **Axora**, a unified platform for managing startups
-- 🧩 Previously an SDE-1 Intern @ **Udaanly**
+- 🧩 Previously an SDE-1 Intern @ **Udaan**
 - 📬 Reach me at **abhihonnapure@gmail.com**
 
 <hr>
