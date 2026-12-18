@@ -1,42 +1,13 @@
-<h1 align="center">Hey 👋, I'm Abhishek Honnapure</h1>
-<h3 align="center">Full-Stack Software Engineer | Founder @ Aivorylabs</h3>
-<hr>
+# Hey, I'm Abhishek Honnapure
 
-### 🧭 About Me
+### Full-Stack & AI Engineer | Founder @ Aivorylabs
 
-- 🚀 Founder & Full Stack Engineer @ **[Aivorylabs](https://aivorylabs.in)** — a software consultancy where I own the full engagement lifecycle, from client scoping to deployment
-- 🛰️ Currently building **Axora**, a unified AI gateway routing chat completions across multiple LLM providers with streaming and usage tracking
-- 🧩 Previously an SDE-1 Intern @ **Udaan.com**, building microservices and real-time risk-scoring systems
-- 📫 Reach me at **abhihonnapure@gmail.com**
+I build and ship production AI systems and full-stack products — multi-agent LLM workflows, RAG pipelines with source-cited answers, and evaluation/verification layers that measure whether the output is actually right.
 
-<hr>
-
-### 💡 What I Do
-
-- ⚙️ MVP & Prototyping
-- ⚔️ Cross Platform Development
-- 🤖 AI & Automation
-- 🛠️ System Design
-- 👨‍💻 Technical Consulting
-
-<hr>
-
-### ⬇️ Connect with Me
-
-<p align="center">
- <a href="https://www.linkedin.com/in/abhishek-honnapure-547636232/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
- <a href="https://twitter.com/AbhishekHonnap4"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white"/></a>
- <a href="https://www.instagram.com/abhishek_honnapure/"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white"/></a>
-</p>
-
-<hr>
-
-### 📊 GitHub Stats & Activity
-
-<a href="https://honnapure.com"><img src="https://github-readme-activity-graph.vercel.app/graph?username=its-abhishek&theme=tokyo-night&bg_color=150220&hide_border=true&point=false&line=1D3DEDFF&radius=8&area=true&area_color=1D3DEDFF&title_color=ffffff&color=ffffff" width="100%"/></a>
-
-<hr>
-
-<div align="center">
-***** Show some ❤️ by starring some of my repositories! *****
-</div>
+- **Founder & Full Stack Engineer @ [Aivorylabs](https://aivorylabs.in)** — sole engineer for a software consultancy; I own client scoping, architecture, APIs and deployment end to end.
+- **Building [MedDocs AI](https://meddoc-ai-zeta.vercel.app)** — multi-agent classification, extraction and verification of healthcare documents (LangGraph, FastAPI, pgvector RAG). An independent verifier cross-checks every extraction against the source text; benchmarked on 24 documents / 127 ground-truth rows.
+- **Building [Axora](https://axora.aivorylabs.in)** — unified AI gateway routing across LLM providers with streaming, tool-calling passthrough and per-request usage/cost tracking.
+- **Previously SDE Intern @ Udaan.com** — microservices and real-time risk scoring (150+ requests/day, turnaround from 24 hours to under 3 minutes, 90% accuracy over 50+ cases); lending-app UI, onboarding and production iOS/Android testing.
+- **Stack:** Python, TypeScript, FastAPI, Node.js, React/Next.js, React Native, PostgreSQL, Redis, Kafka, Docker, AWS/Azure, LangGraph, RAG, LLM evals.
+- **Open to:** AI Engineer, Full-Stack and Forward Deployed Engineer roles at product startups — Bengaluru or remote, can join immediately.
+- Reach me: abhihonnapure@gmail.com · [LinkedIn](https://www.linkedin.com/in/abhishekhonnapure) · [honnapure.com](https://honnapure.com)
